@@ -1,0 +1,32 @@
+name: agromindai
+description: A new Flutter project for AgroMindAI.
+publish_to: 'none' # Remove this line if you intend to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # For API calls
+  http: ^1.2.1
+  # For image picking (required for diagnosis feature)
+  image_picker: ^1.1.2
+  # For state management (simple provider)
+  provider: ^6.1.2
+  # For icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
